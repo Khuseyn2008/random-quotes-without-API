@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Quotes</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-300 text-gray-800 min-h-screen flex flex-col items-center p-4">
+
+  <div class="w-full max-w-md bg-sky-200 rounded-lg shadow-md p-6 mt-10">
+    <h1 class="text-2xl text-amber-800 font-semibold text-center mb-6">Цитаты</h1>
+    <div class="quoteBlock mt-6 text-center hidden">
+        <p class="quoteText text-lg italic mb-2 text-purple-800">"Цитата появится здесь..."</p>
+        <p class="quoteAuthor text-right text-pink-800 mb-3">— Автор</p>
+      </div>  
+    <button
+      class="getQuoteBtn w-full bg-blue-500 hover:bg-blue-600 text-yellow-300 font-medium py-2 px-4 rounded cursor-pointer transition">
+      Получить цитату
+    </button>
+  </div>
+  <script src="script.js">
+
+  </script>
+</body>
+</html>
