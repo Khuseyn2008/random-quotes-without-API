@@ -1,0 +1,1 @@
+# random-quotes-without-API
